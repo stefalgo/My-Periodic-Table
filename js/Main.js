@@ -189,7 +189,11 @@ function visualize(array, prop, useLog = false, displayData = true, minColor = '
 
     document.getElementById('rangeGradient').style.background = `linear-gradient(to top, ${maxColor}, ${minColor})`;
 
-    if (displayData) displayDataOnElement(array, prop, 7, x => x.toLocaleString(t("language.code")));
+    if (displayData) {
+        displayDataOnElement(array, prop, 7,
+            x => x == null ? '' : Number(x).toLocaleString(t("language.code"))
+        );
+    }
 
     const maxRaw = Math.max(...data.map(d => d.val));
 
