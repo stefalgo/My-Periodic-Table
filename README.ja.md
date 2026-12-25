@@ -84,6 +84,7 @@ https://wikipedia.org
         "category": "nonmetal",
         "period": 1,
         "group": 1,
+        "radioactive": null,
         "discovered": "1766"
     },
     //...

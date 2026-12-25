@@ -83,6 +83,7 @@ Current in use: `JsonData/ElementsV6.json` and `JsonData/spectrum.json`
         "category": "nonmetal",
         "period": 1,
         "group": 1,
+        "radioactive": null,
         "discovered": "1766"
     },
     //...
