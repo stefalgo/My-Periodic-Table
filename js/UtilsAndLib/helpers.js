@@ -195,6 +195,7 @@ export function lastElectronCount(eConfig) {
 }
 
 export function getRepresentativeOxidation(oxStr) {
+    if (typeof oxStr !== "string" || !oxStr) return "";
     return oxStr
         .split(",")
         .map(s => s.trim())
