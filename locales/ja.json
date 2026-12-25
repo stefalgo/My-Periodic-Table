@@ -9,6 +9,7 @@
     "button.share": "ページを共有",
     "button.minigame": "ミニゲーム",
     "button.colorScheme": "カラーテーマ",
+    "button.downloadJsonDataset": "JSONデータを保存",
 
     "element.detail.pdfDownload": "PDFをダウンロード",
     "element.detail.openInWiki": "Wikipediaで開く",

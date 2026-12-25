@@ -9,6 +9,7 @@
     "button.share": "Κοινοποίηση",
     "button.minigame": "Μίνι παιχνίδι",
     "button.colorScheme": "Χρωματικό θέμα",
+    "button.downloadJsonDataset": "Λήψη JSON στοιχείων",
 
     "element.detail.pdfDownload": "Λήψη αρχείου PDF",
     "element.detail.openInWiki": "Ανοιγμα στη Βικιπαίδεια",

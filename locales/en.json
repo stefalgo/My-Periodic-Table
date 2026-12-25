@@ -9,6 +9,7 @@
     "button.share": "Share Page",
     "button.minigame": "Minigame",
     "button.colorScheme": "Colour Scheme",
+    "button.downloadJsonDataset": "Download JSON dataset",
 
     "element.detail.pdfDownload": "Download PDF",
     "element.detail.openInWiki": "Open in Wikipedia",
